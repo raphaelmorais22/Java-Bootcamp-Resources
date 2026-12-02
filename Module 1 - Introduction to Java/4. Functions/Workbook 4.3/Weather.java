@@ -6,7 +6,9 @@ public class Weather {
 
         //Task 3 - Call the printTemperatures function. 
         
-        
+        printTemperatures(midnight);
+        printTemperatures(evening);
+        printTemperatures(noon);
     }
 
 
