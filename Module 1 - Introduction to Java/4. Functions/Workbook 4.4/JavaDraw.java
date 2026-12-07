@@ -15,7 +15,7 @@ public class JavaDraw {
         //Task 1 – Pick up the user's choice.
         int userChoice = scan.nextInt() ;
         //Task 3 – Call the draw function, and pass in the user's choice.
-        
+        draw(userChoice);
         scan.close();
     }
 
